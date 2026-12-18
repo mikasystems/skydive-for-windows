@@ -1,0 +1,4 @@
+@Computer open my notes from [file].
+Find every decision and action item.
+Add them to [tracker app] with an owner and a date.
+Ask me before saving anything.

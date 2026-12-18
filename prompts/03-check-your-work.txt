@@ -1,0 +1,8 @@
+@Computer open the file you just saved.
+
+Check it the way a stranger would:
+- is every change from your report really there?
+- do the totals add up? Recalculate them yourself
+- did anything get lost when saving?
+
+Fix what's wrong, save again, and tell me what you fixed.

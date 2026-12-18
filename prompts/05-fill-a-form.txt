@@ -1,0 +1,4 @@
+@Computer open [document] and the form in [app].
+Copy the matching details into the form, field by field.
+Leave any field you're unsure about empty and tell me which ones.
+Do not press submit.

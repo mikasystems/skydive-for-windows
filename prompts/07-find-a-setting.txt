@@ -1,0 +1,3 @@
+@Computer in [app], find where to change [setting].
+Show me the path step by step, then stop.
+Don't change anything.

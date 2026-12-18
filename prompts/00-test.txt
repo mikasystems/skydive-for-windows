@@ -1,0 +1,1 @@
+@Computer open Notepad, type hello, and save it as test.txt in this folder

@@ -1,0 +1,5 @@
+@Computer follow this plan step by step.
+Stop and ask me if a step doesn't match what you see on the screen.
+Stop and ask me before any step marked [NEEDS YES].
+
+[paste the plan]

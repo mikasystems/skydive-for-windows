@@ -1,0 +1,12 @@
+Don't open any apps yet.
+
+My task: [describe it in plain words]
+
+Write a numbered plan for another AI that will do this by clicking
+through my apps on Windows. For each step write:
+- which app and which window
+- exactly what to click or type
+- how to check the step worked
+
+Mark anything you'd need to guess as [ASK].
+Mark anything that sends, pays, deletes or changes an account as [NEEDS YES].

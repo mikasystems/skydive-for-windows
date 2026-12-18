@@ -1,0 +1,3 @@
+@Computer look at my Downloads folder.
+Group the files into folders by type: documents, images, installers, archives.
+Show me the plan first. Move nothing until I say yes. Delete nothing.

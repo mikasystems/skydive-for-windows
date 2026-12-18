@@ -1,0 +1,9 @@
+@Computer use LibreOffice Calc or Excel. Work in the app, not with code.
+
+1. Open examples/expenses.xlsx in this folder
+2. Save a copy as expenses_clean.xlsx and change only the copy
+3. Put every date in one format: DD.MM.YYYY
+4. Turn every amount into a plain number with 2 decimals
+5. Fill unclear cells yellow. Fill duplicate rows red. Delete nothing
+6. Add a sheet called Summary with totals per month and per category
+7. Save, then list what you changed and what you were not sure about
